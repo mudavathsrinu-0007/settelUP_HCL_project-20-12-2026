@@ -1,0 +1,15 @@
+# Build outputs & dependencies
+node_modules/
+dist/
+target/
+/settleup/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Tooling & runtime
+.github/modernize/
+.DS_Store
+*.log
